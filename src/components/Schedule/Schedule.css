@@ -1,0 +1,6 @@
+#schedule-container i{
+    color: var(--main-color-dark);
+}
+#schedule-container > div:first-of-type{
+    margin: 0 1em 0 1em;
+}

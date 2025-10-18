@@ -1,0 +1,31 @@
+#service-work-container{
+    margin: 2.5em;
+    color: var(--main-color-dark);
+    justify-content: space-between;
+}
+#service-work-container #number{
+    display: table;
+    width: 60px;
+    height: 60px;
+    border-radius: 0.5em;
+}
+#service-work-container #number span{
+    display: table-cell;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    user-select: none;
+}
+#service-work-container #text{
+    margin-top: 1em;
+    font-size: 1em;
+    font-weight: bold;
+    user-select: none;
+}
+#service-work-container #description{
+    margin-top: 1em;
+    font-size: 0.8em;
+    user-select: none;
+}

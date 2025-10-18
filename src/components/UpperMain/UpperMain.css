@@ -1,0 +1,41 @@
+#main-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--main-color-main);
+}
+#container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 10%;
+}
+#container > div:first-child {
+    width: 38%;
+    align-content: center;
+}
+.white-h2 {
+    float: left;
+    color: white;
+}
+.light-h2 {
+    float: right;
+    color: var(--main-color-light);
+}
+#main-button {
+    margin-top: 1em;
+    font-size: 1.2em;
+    height: 2em;
+    width: 70%;
+    clear: both;
+}
+#main-image{
+    width: 40%;
+    display: flex;
+    align-items: flex-end;
+}
+#main-image > img {
+    width: 450px;
+}

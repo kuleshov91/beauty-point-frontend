@@ -1,0 +1,110 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 95%;
+    max-width: 700px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  }
+  
+  .services-edit-list {
+    margin-bottom: 20px;
+  }
+  
+  .service-block {
+    position: relative;
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    background-color: #f9f9f9;
+  }
+  
+  .service-main-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  
+  .compact-select {
+    flex: 2;
+    min-width: 120px;
+    padding: 6px;
+    font-size: 0.95em;
+  }
+  
+  .compact-input {
+    flex: 1;
+    min-width: 60px;
+    padding: 6px;
+    font-size: 0.95em;
+  }
+  
+  .description-input {
+    margin-top: 8px;
+    width: 100%;
+    padding: 6px;
+    font-size: 0.95em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .delete-button-wrapper {
+    flex-shrink: 0;
+  }
+  
+  .delete-button {
+    border: solid 2px white;
+    background-color: #B96C86;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9em;
+    margin-bottom: 5px;
+  }
+  
+  .add-button,
+  .save-button,
+  .cancel-button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  /* .add-button {
+    background-color: #007bff;
+    color: white;
+  } */
+  
+  .save-button {
+    border: solid 2px white;
+    background-color: #8DA650;
+    color: white;
+    margin-right: 10px;
+  }
+  
+  .cancel-button {
+    border: solid 2px white;
+    background-color: #B96C86;
+    color: white;
+  }
+  

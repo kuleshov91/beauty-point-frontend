@@ -1,0 +1,9 @@
+.input-register {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    padding: 6px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }

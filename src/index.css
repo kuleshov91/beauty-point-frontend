@@ -1,0 +1,53 @@
+@font-face {
+  font-family: comfortaa;
+  src: url(/fonts/Comfortaa-Regular.ttf);
+}
+:root {
+  margin: 0;
+  scroll-behavior: auto;
+  font-family: comfortaa, serif;
+  color: white;
+  font-size: 20px;
+  /* --main-color-main: #393B5A; */
+  --main-color-main: #403B5C;
+  --main-color-light: #EDCEE4;
+  --main-color-dark: #414049;
+  --button-shadow-first: rgba(150,150,150,0.24);
+  --button-shadow-second: rgba(150,150,150,0.19);
+}
+body {
+  scroll-behavior: auto;
+  margin: 0;
+  font-size: 20px;
+  min-width: 320px;
+  min-height: 100vh;
+}
+button {
+  font-family: comfortaa, serif;
+  cursor: pointer;
+  font-size: 20px;
+  border-radius: 1em;
+  padding: 0 1.5em;
+  height: 40px;
+  border: 0;
+  border: 2px solid transparent;
+  color: var(--main-color-dark);
+  background-color: var(--main-color-light);
+}
+button:hover{
+  border: solid 2px var(--main-color-dark);
+}
+a {
+  cursor: pointer;
+  text-decoration: none;
+}
+a:hover {
+  color: var(--main-color-light);
+}
+h2 {
+  margin: 5px;
+  user-select: none;
+}
+span, li, img, h3, a{
+  user-select: none;
+}

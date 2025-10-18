@@ -1,0 +1,28 @@
+#simple-header{
+    padding: 0 4em 0 4em;
+    height: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--main-color-main);
+}
+#simple-header #logo{
+    width: 200px;
+    height: 50px;
+}
+#simple-header #log-in{
+    height: 35px;
+}
+
+/* #simple-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+  }
+  
+  #simple-header-buttons button {
+    margin-left: 10px;
+  } */
+  

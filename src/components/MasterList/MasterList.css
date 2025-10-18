@@ -1,0 +1,11 @@
+#master-list{
+    margin-left: 0;
+    padding-left: 0;
+    display: grid;
+    grid-auto-flow: row;
+    gap: 1em;
+    list-style: none;
+}
+#master-list li {
+    padding-right: 1em;
+}

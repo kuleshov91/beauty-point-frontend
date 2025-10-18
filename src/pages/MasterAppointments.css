@@ -1,0 +1,30 @@
+#master-appointments-container {
+    display: flex;
+    gap: 2em;
+    padding: 2em;
+  }
+  
+  .appointments-column {
+    flex: 1;
+    border-right: 1px solid #ccc;
+    padding-right: 2em;
+  }
+  
+  .stats-column {
+    flex: 1;
+    padding-left: 2em;
+  }
+
+  ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 30px;
+  }
+  
+  .service-li {
+    margin-bottom: 20px; /* Было 10px */
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    color: #000;
+  }
+  

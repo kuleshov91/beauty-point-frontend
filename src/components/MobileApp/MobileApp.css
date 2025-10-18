@@ -1,0 +1,47 @@
+#mobile-container{
+    width: 85%;
+    margin: 0 auto;
+    margin-top: 3em;
+    border-radius: 2em;
+    background-color: #03839A;
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#mobile-container h2{
+    margin-left: 0.7em;
+    font-size: 1.8em;
+}
+#mobile-container div:first-child{
+    margin-top: 2em;
+    margin-left: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#mobile-container ul{
+    margin-top: 1em;
+}
+#mobile-container li{
+    margin-top: 1em;
+    font-size: 1.2em;
+}
+#mobile-container #mobile-stores{
+    margin-left: 2em;
+}
+#mobile-container #mobile-stores img{
+    cursor: pointer;
+    width: 240px;
+    height: 80px;
+}
+#mobile-container #main-phone{
+    display: flex;
+    align-items: flex-end;
+    margin-top: 2em;
+    margin-right: 2em;
+}
+#mobile-container #main-phone img{
+    width: 500px;
+    height: 500px;
+}

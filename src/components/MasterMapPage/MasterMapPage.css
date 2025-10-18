@@ -1,0 +1,75 @@
+#master-map-container{
+    height: 180px;
+    border-radius: 1em;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#master-map-container:hover{
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.23);
+}
+#master-map-container > div:first-of-type{
+    display: flex;
+    flex-direction: row;
+}
+#master-map-container #salon-photo img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 1em;
+    margin: 0.8em 0 0.8em 0.8em;
+}
+#master-map-container #description {
+    margin: 1em 0 1em 1em;
+    display: flex;
+    flex-direction: column;
+}
+#master-map-container #description > span:last-of-type{
+    margin-top: auto;
+}
+#master-map-container #location span{
+    font-size: 0.8em;
+}
+#master-map-container #location img{
+    width: 0.7em;
+    height: 0.7em;
+    padding-right: 0.3em;
+    object-fit: cover;  
+}
+#master-map-container #rating span{
+    font-size: 0.8em;
+}
+#master-map-container #rating img{
+    width: 0.7em;
+    height: 0.7em;
+    padding-right: 0.3em;
+    object-fit: cover;  
+}
+#master-map-container #categories{
+    font-size: 0.7em;
+    line-height: 1em;
+}
+#master-map-container #photo-rating{
+    margin: 0.5em 1em 1em 0;
+    width: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#master-map-container #photo-rating #photo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--main-color-main);
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+}
+#master-map-container #photo-rating #photo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}

@@ -1,0 +1,24 @@
+#siteMap {
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+}
+#siteMap > div{
+    margin: 0 1em;
+    display: flex;
+    flex-direction: column;
+}
+#siteMap h3{
+    font-size: 1em;
+    margin: 0.5em 0;
+    
+}
+#siteMap span {
+    cursor: pointer;
+    margin-bottom: 0.5em;
+    font-size: 0.7em;
+}
+#siteMap span:hover {
+    color: var(--main-color-light);
+}

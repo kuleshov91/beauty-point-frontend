@@ -1,0 +1,80 @@
+body {
+    overflow: hidden;
+  }
+  
+  .modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.5);
+    display: flex; justify-content: center; align-items: center;
+    z-index: 1000;
+    overflow: hidden;
+  }
+  
+  .modal-content {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+    max-width: 90vw;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    color: #000;
+  }
+  
+  h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 15px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  }
+  
+  .full-width {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+  }
+  
+  .warning {
+    color: red;
+    font-size: 13px;
+    margin-top: -5px;
+    margin-bottom: 10px;
+  }
+  
+  .button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .confirm-button,
+  .cancel-button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  
+  .confirm-button {
+    background-color: #f7c4d1;
+    color: #000;
+  }
+  
+  .cancel-button {
+    background-color: #eee;
+    color: #333;
+  }
+  

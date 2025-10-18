@@ -1,0 +1,54 @@
+#master-container {
+    height: 180px;
+    border-radius: 1em;
+    cursor: pointer;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.23);
+    display: flex;
+    flex-direction: column;
+}
+#master-container > div:first-of-type{
+    height: 150px;
+    display: flex;
+    flex-direction: row;
+}
+#master-container > div:last-of-type{
+    height: 1.5em;
+    margin: 0 1em 0 1em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+#master-photo img{
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 1em;
+    margin: 0.8em 0 0 0.8em;
+}
+#master-container #categories{
+    margin-bottom: 1em;
+    font-size: 0.7em;
+    font-weight: 500;
+    line-height: 1em;
+}
+#master-container #description {
+    margin-left: 0.8em;
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between;
+    padding-top: 1em;
+    padding-bottom: 0.5em;
+}
+#master-container #description span{
+    font-size: 0.8em;
+}
+#master-container #description img{
+    width: 0.7em;
+    height: 0.7em;
+    padding-right: 0.3em;
+    object-fit: cover;  
+}
+#master-name{
+    font-size: 1em !important;
+    font-weight: bold;
+}

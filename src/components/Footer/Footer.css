@@ -1,0 +1,55 @@
+#footer {
+    margin-top: 3em;
+    height: 180px;
+    background-color: var(--main-color-main);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2em 2em 0.5em 2em;
+}
+#footer:first-child{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#logoAndInfo {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#info {
+    margin-top: 1em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#contacts{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 50%;
+    height: 100%;
+}
+#socialMedia{
+    text-align: left;
+    width: 50%;
+    height: 100%;
+}
+#socialMedia > span {
+    margin-top: 1em;
+}
+#socialMedia > div{
+    display: flex;
+    flex-direction: row;
+    margin-top: 0.5em;
+}
+#footer > div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#copyright {
+    color: white;
+    font-size: 0.5em;
+}

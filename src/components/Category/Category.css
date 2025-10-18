@@ -1,0 +1,28 @@
+.category {
+    cursor: pointer;
+    text-align: center;
+    margin: 10px;
+    width: 250px;
+    height: 250px;
+    background-color: var(--main-color-light);
+    border-radius: 2em;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.23);
+}
+
+.category:hover {
+    border: 3px solid var(--main-color-dark);
+    margin:-3px;
+}
+
+.category > img {
+    vertical-align: top;
+    margin-top: 20px;
+    width: 150px;
+    height: 150px;
+}
+
+.category > span {
+    display: block;
+    color: var(--main-color-dark);
+    margin-top: 25px;
+}

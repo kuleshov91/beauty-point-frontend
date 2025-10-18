@@ -1,0 +1,72 @@
+#profile-desc-container{
+    width: 80%;
+    height: 500px;
+    background-color: var(--main-color-light);
+    border-radius: 2em;
+    margin: 2em auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    color: var(--main-color-dark) 
+}
+#profile-desc-container > div:first-of-type{
+    display: flex;
+    flex-direction: row;
+}
+#profile-desc-container #salon-photo img{
+    width: 460px;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 1em;
+    margin-left: 1em;
+}
+#profile-desc-container #profile-desc{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+    margin: 2em;
+}
+#profile-desc-container #profile-desc #name{
+    font-size: 2em;
+}
+#profile-desc-container #profile-main-image{
+    height: 100px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1em 1em 0 1em;
+    border-radius: 50%;
+    background-color: var(--main-color-main);
+}
+#profile-desc-container #profile-main-image img{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: solid 3px white;
+}
+#profile-desc-container #book-service{
+    color: white;
+    width: 250px;
+    background-color: var(--main-color-main);
+}
+#profile-desc-container #book-service:hover{
+    border: solid 2px white;
+}
+#profile-desc-container #rating{
+    margin-top: 0.5em;
+}
+#profile-desc-container #location img{
+    width: 1em;
+    height: 1em;
+    padding-right: 0.3em;
+    object-fit: cover;  
+}
+#profile-desc-container > div:last-of-type #rating img{
+    width: 1em;
+    height: 1em;
+    padding-right: 0.3em;
+    object-fit: cover;  
+}

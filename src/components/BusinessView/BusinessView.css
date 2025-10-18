@@ -1,0 +1,46 @@
+#business-container{
+    width: 85%;
+    margin: 0 auto;
+    margin-top: 3em;
+    border-radius: 2em;
+    background-color: #B96C86;
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+#business-container div:first-child{
+    margin: 2em 0 1em 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#business-container h2{
+    margin-left: 0.7em;
+    font-size: 1.8em;
+}
+#business-container span{
+    margin-left: 1.5em;
+    line-height: 1.8em;
+    font-size: 1.2em;
+}
+#business-container #buttons{
+    height: 3em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#business-container #buttons button{
+    height: 2.5em;
+}
+#business-container #buttons #manager{
+    color: white;
+    background-color: #03839A;
+}
+#business-container #buttons #artist{
+    background-color: white;
+}
+#business-container #calendar{
+    margin-top: 1em;
+}

@@ -1,0 +1,15 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+.header-dark{
+  margin-top: 2em;
+  color: var(--main-color-dark)
+}
+#service-works{
+  margin: 0 5em;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% / 4));
+  text-align: left;
+}

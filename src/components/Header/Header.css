@@ -1,0 +1,15 @@
+#header {
+    padding: 1.5em 3em 1.5em 4em;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: var(--main-color-main);
+}
+a {
+    color: white;
+    margin-right: 50px;
+}
+
+#profile-button {
+    margin-right: 10px;
+  }

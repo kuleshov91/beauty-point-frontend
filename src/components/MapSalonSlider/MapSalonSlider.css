@@ -1,0 +1,31 @@
+#map-salon-slider{
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+#map-salon-slider .circle{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    width: 2em;
+    height: 2em;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 5;
+}
+#map-salon-slider .circle:hover{
+    background-color: rgba(255, 255, 255, 0.4);
+}
+#map-salon-slider .circle-left{
+    left: 1em;
+}
+#map-salon-slider .circle-right{
+    right: 0.2em;
+}
+#map-salon-slider i {
+    margin: 0 auto;
+    font-size: 1em;
+    z-index: 10; 
+}
